@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo de Productos — Prácticas DOM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1 id="titulo">Catálogo de Productos</h1>
+    <p class="subtitulo" id="subtitulo">Explora y manipula el DOM con JavaScript — prueba los botones del panel</p>
+
+    <div class="controles">
+      <button id="btnCargar">Cargar productos</button>
+      <input type="text" id="busqueda" placeholder="Buscar producto...">
+      <select id="filtroCategoria">
+        <option value="">Todas las categorías</option>
+        <option value="tech">Tecnología</option>
+        <option value="hogar">Hogar</option>
+        <option value="ropa">Ropa</option>
+      </select>
+      <span class="estado" id="estado"></span>
+    </div>
+
+    <div id="error" class="mensaje-error oculto">
+        Ocurrió un error al cargar los productos.
+    </div>
+
+    <div id="contenedorProductos" class="grid-productos"></div>
+
+    <!-- PANEL DE PRÁCTICAS DOM -->
+    <h2>Prácticas DOM</h2>
+    <div class="panel-practicas">
+      <button id="demo-getId">1. getElementById → Resaltar título</button>
+      <button id="demo-queryAll">2. querySelectorAll → Destacar ofertas</button>
+      <button id="demo-classList">3. classList.toggle → Alternar destaque</button>
+      <button id="demo-atributos">4. setAttribute / removeAttribute</button>
+      <button id="demo-contenido">5. textContent vs innerHTML</button>
+      <button id="demo-nodo">6. Crear y agregar nodo</button>
+      <button id="demo-events">7. addEventListener dinámico</button>
+      <button id="demo-error">8. Mostrar / ocultar error</button>
+    </div>
+
+    <div id="log" class="log">Aquí verás qué método del DOM se ejecutó...</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

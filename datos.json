@@ -1,0 +1,63 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Auriculares BT",
+      "precio": 89900,
+      "stock": 12,
+      "categoria": "tech",
+      "oferta": true,
+      "descripcion": "Auriculares inalámbricos con cancelación de ruido y 30h de batería."
+    },
+    {
+      "id": 2,
+      "nombre": "Lámpara LED",
+      "precio": 34500,
+      "stock": 0,
+      "categoria": "hogar",
+      "oferta": false,
+      "descripcion": "Lámpara de escritorio con luz cálida, fría y neutra ajustable."
+    },
+    {
+      "id": 3,
+      "nombre": "Teclado Mecánico",
+      "precio": 145000,
+      "stock": 5,
+      "categoria": "tech",
+      "oferta": true,
+      "descripcion": "Teclado TKL con switches Blue, retroiluminación RGB y cable USB-C."
+    },
+    {
+      "id": 4,
+      "nombre": "Camiseta Lino",
+      "precio": 52000,
+      "stock": 20,
+      "categoria": "ropa",
+      "oferta": false,
+      "descripcion": "Camiseta unisex de lino 100%, disponible en tallas S a XL."
+    },
+    {
+      "id": 5,
+      "nombre": "Cafetera Express",
+      "precio": 210000,
+      "stock": 3,
+      "categoria": "hogar",
+      "oferta": true,
+      "descripcion": "Cafetera de 15 bares de presión, depósito de 1.5L y vaporizador de leche."
+    },
+    {
+      "id": 6,
+      "nombre": "Zapatillas Run",
+      "precio": 175000,
+      "stock": 8,
+      "categoria": "ropa",
+      "oferta": false,
+      "descripcion": "Zapatillas de running con suela amortiguada, tallas 36–44."
+    }
+  ],
+  "categorias": [
+    { "id": "tech",  "label": "Tecnología" },
+    { "id": "hogar", "label": "Hogar"      },
+    { "id": "ropa",  "label": "Ropa"       }
+  ]
+}
